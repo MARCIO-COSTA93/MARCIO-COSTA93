@@ -1,4 +1,4 @@
--  Hi, I’m @MARCIO-COSTA93 I have a degree in Electronic Engineering and also in Computer Systems (UFF).
+-  Hi, I’m @MARCIO-COSTA93 I have a degree in Electronic Engineering and also in Computer Systems.
 -  I’m interested in Embedded Systems ,Data Science, Data Engineering , Database and AI.
 -  Lato Sensu Postgraduate Specialization in Project and Business Management in Information Technology.
 -  Lato Sensu Postgraduate Specialization in Networks and Distributed Computing.
