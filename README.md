@@ -31,7 +31,7 @@ Postgraduate Specializations:
 ## Technologies
 
 Languages:
-Python | C/C++ | Java | SQL
+Python | R | C/C++ | Java | SQL
 
 AI:
 TensorFlow | Scikit-learn | YOLO | LLMs | RAG
