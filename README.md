@@ -1,13 +1,61 @@
--  Hi, I’m @MARCIO-COSTA93 I have a degree in Electronic Engineering and also in Computer Systems.
--  I’m interested in Embedded Systems ,Data Science, Data Engineering , Database and AI.
--  Lato Sensu Postgraduate Specialization in Project and Business Management in Information Technology.
--  Lato Sensu Postgraduate Specialization in Networks and Distributed Computing.
--  Lato Sensu Postgraduate Specialization in Internet of Things - IoT Specialization
--  I’m currently learning Python ,Java ,Cuda and Halide
--  I’m looking to collaborate on ...
--  How to reach me ...
+# Hi, I'm Marcio Oliveira 👋
 
-<!---
-MARCIO-COSTA93/MARCIO-COSTA93 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+AI Engineer | Data Scientist | Embedded & Distributed Systems
+
+Electronic Engineer and Computer Systems professional working at the intersection of Artificial Intelligence, Data Science, IoT, Embedded Systems and emerging technologies.
+
+## About me
+
+🎓 Electronic Engineering — CEFET/RJ  
+🎓 Computer Systems — UFF  
+
+Professor Substitute — IFRJ
+
+Postgraduate Specializations:
+- Networks and Distributed Computing
+- IT Project Management and Business
+- Internet of Things
+
+## Areas of Interest
+
+🤖 Artificial Intelligence & Machine Learning  
+🧠 Generative AI (LLMs, RAG, AI Agents)  
+📊 Data Science & Data Engineering  
+👁️ Computer Vision  
+🌐 Distributed Systems  
+⚙️ Embedded Systems & IoT  
+🚗 Automotive Software  
+🔗 Web 3.0 & Blockchain  
+⚛️ Quantum Computing
+
+## Technologies
+
+Languages:
+Python | C/C++ | Java | SQL
+
+AI:
+TensorFlow | Scikit-learn | YOLO | LLMs | RAG
+
+Data:
+Pandas | NumPy | Spark | ETL
+
+Backend:
+FastAPI | Flask | Spring Boot
+
+Systems:
+Linux | Git | Docker | Embedded Systems
+
+## Research & Projects
+
+- IoT anomaly detection using Machine Learning
+- Quantum Machine Learning applications
+- Computer Vision systems
+- Generative AI applications
+- Embedded and distributed systems
+
+## Currently exploring
+
+⚛️ Quantum Computing  
+🚗 Automotive Software  
+🧩 AI Agents  
+🔬 Applied Research
