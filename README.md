@@ -6,7 +6,7 @@ Electronic Engineer and Computer Systems professional working at the intersectio
 
 ## About me
 
-🎓 Electronic Engineering — UFRJ  
+🎓 Electronic Engineering — CEFET-RJ  
 🎓 Computer Systems — UFF  
 
 Professor Substitute — IFRJ
