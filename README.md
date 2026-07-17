@@ -1,4 +1,4 @@
-# Hi, I'm Marcio Oliveira 👋
+# Hi, I'm Marcio Oliveira 
 
 AI Engineer | Data Scientist | Embedded & Distributed Systems
 
