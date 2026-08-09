@@ -2,7 +2,7 @@
 
 AI Engineer | Data Scientist | Embedded & Distributed Systems
 
-Electronic Engineer and Computer Systems professional working at the intersection of Artificial Intelligence, Data Science, IoT, Embedded Systems and emerging technologies.
+Electronic Engineer and Computer Systems professional with a double degree, working at the intersection of Artificial Intelligence, Data Science, IoT, Embedded Systems and emerging technologies.
 
 ## About me
 
