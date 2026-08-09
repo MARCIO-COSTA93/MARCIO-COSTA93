@@ -7,6 +7,7 @@ Electronic Engineer and Computer Systems professional with a double degree, work
 ## About me
 
 🎓 **Electronic Engineering** — CEFET-RJ
+
 🎓 **Computer Systems** — UFF
 
 ### Professional Experience
