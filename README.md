@@ -1,161 +1,164 @@
-# Hi, I'm Marcio Oliveira 👋
+# Hi, I'm Marcio Oliveira 
 
-### AI Engineer | Data Scientist | Embedded & Distributed Systems
+### AI Engineer | Generative AI, RAG & AI Agents | LLM Engineering
 
-Electronic Engineer and Computer Systems professional with a double degree, working at the intersection of **Artificial Intelligence, Data Science, Software Engineering, Embedded Systems and Distributed Systems**.
+Electronic Engineer and Computer Systems professional with a double degree, focused on **Artificial Intelligence Engineering, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents**.
 
-## About me
+I work with AI-powered applications, intelligent automation, information retrieval, machine learning, and software engineering, combining engineering foundations with applied AI development and research.
+
+## About Me
 
 🎓 **Electronic Engineering** — CEFET-RJ
 
 🎓 **Computer Systems** — UFF
 
-### Professional Experience
+👨‍🏫 **Substitute Professor** — IFRJ | 2026
 
-👨‍🏫 **Substitute Professor — IFRJ**
-*2026*
+Teaching Computer Networks and Information Technology at technical and higher-education levels.
 
-Teaching in **Computer Networks and Information Technology** at technical and higher-education levels.
+My academic and professional background also includes postgraduate specializations in Networks and Distributed Computing, IT Project Management, and Professional and Technological Education.
 
-### Postgraduate Specializations
+## Professional Focus
 
-* Networks and Distributed Computing
-* IT Project Management and Business
-* Teaching for Professional and Technological Education
+🤖 **Generative AI & LLM Engineering**
+- Large Language Models (LLMs)
+- LLM-powered applications
+- Prompt Engineering
+- Model integration and orchestration
 
-## Current & Recent Programs
+🔎 **RAG & Information Retrieval**
+- Retrieval-Augmented Generation (RAG)
+- Hybrid Search (Dense + Sparse Retrieval)
+- Embeddings and Vector Databases
+- BM25 and Semantic Search
+- Reranking and Context Optimization
+- Retrieval Evaluation
 
-🎓 **PUC-Rio / ECOA — Technological Residency in Generative AI & RAG**
-*2026 — Ongoing*
+🧩 **AI Agents & Agentic Systems**
+- AI Agents and Multi-Agent Systems
+- LangGraph
+- LangChain
+- LlamaIndex
+- Model Context Protocol (MCP)
+- Tool Calling and Workflow Orchestration
 
-🤖 **triggo.ai — AI Engineering Bootcamp**
-*2026*
+⚙️ **AI Engineering & Software Development**
+- Python
+- FastAPI and Flask
+- REST APIs
+- Docker
+- Backend Development
+- AI System Integration
 
-📊 **Indicium — Data & AI Training**
-*2026*
-
-🎓 **PPGI — UTFPR | Master's-level Graduate Course**
-📚 Computer Vision — External Student | 2nd Semester 2026
-
-🔬 **PADIS — Professional Training Program in Microelectronics**
-*318 hours | 2026*
-
-Focus on **Microelectronics, Digital Design, Integrated Circuits and Digital Systems**, combining technical training with a technological residency focused on real-world industry projects.
-
-## Areas of Interest
-
-🤖 **Artificial Intelligence & Machine Learning**
-🧠 **Generative AI, LLMs & RAG**
-🔎 **Semantic Search & Information Retrieval**
-📊 **Data Science & Data Engineering**
-👁️ **Computer Vision**
-🌐 **Distributed Systems**
-⚙️ **Embedded Systems & IoT**
-🚗 **Automotive Software**
-⚛️ **Quantum Computing & Quantum Machine Learning**
-🔗 **Web3 & Blockchain**
+📊 **Machine Learning & Data Engineering**
+- Predictive Modeling
+- Anomaly Detection
+- Data Processing and Analytics
+- Natural Language Processing
+- Data Pipelines
 
 ## Technologies
 
-### Programming
+### Programming Languages
+Python | SQL | R | C/C++ | Java
 
-Python | R | C/C++ | Java | SQL
+### Generative AI & AI Engineering
+LangChain | LangGraph | LlamaIndex | MCP | OpenAI API | Gemini API | LLMs | Prompt Engineering | AI Agents
 
-### AI & Machine Learning
-
-PyTorch | TensorFlow | Scikit-learn | YOLO | OpenCV | LLMs | RAG
-
-### AI Engineering
-
-Embeddings | Vector Databases | Semantic Search | Reranking | AI Agents
-
-### Data
-
-Pandas | NumPy | Spark | ETL | PostgreSQL | Elasticsearch
-
-### Backend
-
-FastAPI | Flask | Spring Boot
-
-### Systems & Infrastructure
-
-Linux | Git | Docker | Embedded Systems | AWS | Azure | Terraform
-
-## Research & Projects
-
-### Generative AI & RAG
-
-* Hybrid RAG systems
-* Semantic and lexical search
-* Reranking
-* LLM-based applications
-* AI Agents
+### RAG & Information Retrieval
+Embeddings | Vector Databases | FAISS | BM25 | Hybrid Search | Semantic Search | Reranking | RAG Evaluation
 
 ### Machine Learning & Data Science
+PyTorch | TensorFlow | Scikit-learn | Pandas | NumPy | OpenCV | YOLO
 
-* Anomaly detection
-* Predictive modeling
-* Data analysis
-* Natural Language Processing
+### Backend & Databases
+FastAPI | Flask | PostgreSQL | MongoDB | Elasticsearch | REST APIs
 
-### Computer Vision & Deep Learning
+### Cloud & Infrastructure
+Docker | Linux | Git | GitHub Actions | AWS | Azure
 
-* Computer Vision systems
-* Object detection
-* Image classification
-* Deep Learning applications
+## Featured Projects
 
-### Embedded & Distributed Systems
+### Generative AI & RAG
+- Hybrid Retrieval-Augmented Generation systems
+- Document indexing and intelligent information retrieval
+- Semantic and lexical search
+- Reranking and retrieval optimization
+- LLM-based applications with grounded responses and citations
 
-* Embedded systems
-* IoT applications
-* Distributed computing
-* Digital systems
+### AI Agents & Multi-Agent Systems
+- Agentic workflows
+- Multi-agent orchestration
+- Tool integration using MCP
+- Intelligent automation
+- AI-powered business applications
 
-### Quantum Computing
-
-* Quantum Machine Learning
-* Quantum cybersecurity
-* Anomaly detection in quantum networks
+### Machine Learning & Applied AI
+- Anomaly detection
+- Predictive modeling
+- Natural Language Processing
+- Data analysis and visualization
+- Computer Vision and Deep Learning
 
 ## Research & Publications
 
-### CBCTQ 2026 — Congresso Brasileiro de Ciências e Tecnologias Quânticas
+### CBCTQ 2026 — Brazilian Congress of Quantum Science and Technologies
 
-**2 full papers accepted**
+**Two full papers accepted.**
 
 📄 **Quantum Machine Learning for Anomaly Detection in Quantum Network Infrastructure**
-*Area: Quantum Communication*
+
+*Research area: Quantum Communication*
 
 📄 **Quantum-IDS: Intrusion Detection for Cloud Quantum Computing Under Distributional Uncertainty and Adversarial Quantum Workload Telemetry**
-*Area: Quantum Computing*
 
-Research interests include **Quantum Machine Learning, anomaly detection, cybersecurity, quantum networks and cloud quantum computing**.
+*Research area: Quantum Computing and Cybersecurity*
 
-## Graduate-Level Studies
+Research interests include Quantum Machine Learning, anomaly detection, quantum cybersecurity, quantum networks, and cloud quantum computing.
+
+## Education & Professional Development
+
+🎓 **PUC-Rio / ECOA — Technological Residency in Generative AI & RAG**
+*2026 | Completed*
+
+🤖 **triggo.ai — AI Engineering Bootcamp**
+*2026 | Completed*
+
+🔬 **PADIS — Professional Training Program in Microelectronics**
+*318 hours | 2026 | Completed*
+
+Focus on Microelectronics, Digital Design, Integrated Circuits, and Digital Systems.
 
 🎓 **PPGI — UTFPR**
-**Master's-level Graduate Course — Computer Vision**
-*External Student | 2nd Semester 2026*
+*Graduate-Level Course in Computer Vision | External Student | 2026*
 
-Currently studying Computer Vision at graduate level as part of the Postgraduate Program in Computing (PPGI).
+🧠 **TrendsIA — Softex Campinas**
+*2026 | In Progress*
 
-## Currently Exploring
+Practical training focused on building AI agents and real-world AI applications.
 
-🧠 Generative AI & LLM Engineering
-🔎 RAG & Semantic Search
-🧩 AI Agents
-👁️ Computer Vision
-📊 Data & AI Engineering
-⚛️ Quantum Machine Learning
-🔬 Applied AI Research
+⚙️ **EmpreendedorIOT — Hardware BR**
+*2026 | In Progress*
 
-## 🎯 Career Focus
+Training in Entrepreneurship, Internet of Things, Artificial Intelligence, and Cloud Technologies.
+
+## Additional Technical Interests
+
+- Computer Vision and Deep Learning
+- Quantum Machine Learning
+- Distributed Systems
+- Microelectronics and Digital Systems
+- Internet of Things (IoT)
+- Applied AI Research
+
+## Career Focus
 
 I am particularly interested in opportunities involving:
 
-**AI Engineering · Generative AI · LLMs · RAG · Semantic Search · Machine Learning · Computer Vision · Data & AI**
+**AI Engineering · Generative AI · LLM Engineering · RAG · Agentic RAG · AI Agents · Multi-Agent Systems · Semantic Search · AI Solutions Architecture**
+
+My goal is to design, develop, and deploy intelligent applications that solve real-world problems through Generative AI, advanced retrieval techniques, autonomous agents, and software engineering.
 
 ---
 
-📌 This GitHub contains my **projects, experiments, research and continuous learning in Artificial Intelligence, Data, Software Engineering and emerging technologies**.
+📌 This GitHub profile showcases my **AI engineering projects, applied research, software development, and continuous learning**, with a primary focus on Generative AI, RAG, LLMs, and AI Agents.
